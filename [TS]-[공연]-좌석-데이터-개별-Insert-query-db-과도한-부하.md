@@ -5,9 +5,8 @@
 - 개별 요청으로 인해 db에 과도한 부하와 잦은 db 통신
 - ex) 10만건 insert 응답시간  약 77000ms
     
-    ![스크린샷 2024-10-10 시간: 13.23.00.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/bcb792f0-fb93-45bf-a7f4-9ca1a5b84657/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2024-10-10_%E1%84%89%E1%85%B5%E1%84%80%E1%85%A1%E1%86%AB_13.23.00.png)
-    
-
+    ![스크린샷 2024-10-10 시간_ 13 23 00](https://github.com/user-attachments/assets/19a2a4ba-ef26-42d4-9617-5d9c4eb14f8b)
+  
 ## 🔑 해결방안
 
 1. jpa batch 설정을 통해 db 통신 횟수를 줄임
