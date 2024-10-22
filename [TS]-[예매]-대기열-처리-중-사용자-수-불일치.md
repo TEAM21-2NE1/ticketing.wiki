@@ -1,4 +1,4 @@
-## **✅ 문제 상황**
+## ✅ 문제 상황
 
 동시에 10000명의 사용자가 접속할 때, RunningQueue는 10명으로 제한되고 나머지 9990명은 WaitingQueue에 들어가야 하는 상황에서 WaitingQueue의 사용자 수가 예상보다 적게 나타나는 현상이 발생
 
@@ -19,7 +19,7 @@ if (!runningQueue.check(user)) {
 
 ![image (5)](https://github.com/user-attachments/assets/56fe054d-f28d-4317-a7d4-a4d11c5d1fd3)
 
-### **🔑 해결 방안**
+## 🔑 해결 방안
 
 - `available()` 체크를 제거하고 바로 `push()`를 시도
 - 실패 시 예외 처리를 통해 대기열로 이동
