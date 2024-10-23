@@ -3,8 +3,8 @@
 
 ## **🧐 원인 분석**
 
-- user 서버에서 feign client  통신 응답값인 `List<GetNicknameResponseDto>` 를 필터링하는 과정이 오래 걸림 
-- List는 탐색 시 O(n) 시간 복잡도를 가지므로 조회 성능이 Map과 같은 다른 Collection 자료구조에 비해 상대적으로 느림
+- user 서버에서 feign client 통신 응답값인 `List<GetNicknameResponseDto>`에서 각 리뷰마다 nickname을 필터링하는 과정이 오래 걸림
+- List는 탐색 시 O(n) 시간 복잡도를 가지므로 nickname을 찾기 위해 List를 반복 탐색하는 방식은 성능 저하로 이어짐
 
 ## **🔑 해결 방안**
 
