@@ -37,8 +37,7 @@
         
         ```java
          public void saveAll(List<Seat> seats) {
-                String sql = "INSERT INTO p_seat (...) " +
-                        "VALUES (...)";
+                String sql = "INSERT INTO p_seat (...) VALUES (...)";
         
                 List<Object[]> batchArgs = seats.stream()
                         .map(seat -> new Object[] {
