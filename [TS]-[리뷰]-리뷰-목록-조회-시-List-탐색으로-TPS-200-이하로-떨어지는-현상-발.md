@@ -1,13 +1,15 @@
 ## **✅ 문제 상황**
-- 리뷰 목록 조회 시 TPS가 200 이하
+- 리뷰 목록 조회 시 List 탐색으로 TPS 200 이하로 떨어지는 현상 발생
 
 ## **🧐 원인 분석**
 
-- user 서버에서 feign client  통신 응답값인 `List<GetNicknameResponseDto>` 를 파싱하는 과정이 오래 걸림 
+- user 서버에서 feign client  통신 응답값인 `List<GetNicknameResponseDto>` 를 필터링하는 과정이 오래 걸림 
+- List는 탐색 시 O(n) 시간 복잡도를 가지므로 조회 성능이 Map과 같은 다른 Collection 자료구조에 비해 상대적으로 느림
 
 ## **🔑 해결 방안**
 
 ### **`List<GetNicknameResponseDto>` 응답 타입을 `Map<Long, String>`으로 변경**
+- 응답 타입을 O(1)의 시간 복잡도를 가지는 Map 자료구조로 변경
 
 - **User 서버 코드** 
 
